@@ -1,16 +1,50 @@
-# React + Vite
+# React Core Concept Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This is a simple React project that focuses on understanding the **core concepts of React and component-based development**.  
+By building this project, I practiced how React works and improved my **JavaScript logic and problem-solving skills**.
 
-Currently, two official plugins are available:
+The project demonstrates how to fetch data from an API, display it using components, and manage a simple cart system.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
+- React functional components
+- API data fetching
+- Displaying dynamic data
+- Simple cart functionality
+- Basic state management using `useState`
+- Component reusability
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Technologies Used
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## What I Learned
+Through this project, I improved my understanding of:
+
+- React component structure
+- Passing data using **props**
+- Managing state with **useState**
+- Fetching API data
+- Handling user interactions
+- Implementing simple cart logic
+
+---
+
+## Project Purpose
+The main goal of this project is to strengthen my **React fundamentals** and practice building small interactive applications using modern JavaScript and React concepts.
+
+---
+
+## Future Improvements
+- Add cart item quantity control
+- Implement item removal from cart
+- Improve UI design
+- Add local storage support for cart persistence
